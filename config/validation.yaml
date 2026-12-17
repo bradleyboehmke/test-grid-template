@@ -17,7 +17,7 @@ row_rules:
     PJM: {min: 50000, max: 180000}
     PSCO: {min: 1500, max: 13000}
     NEVP: {min: 1000, max: 12000}
-    CAISO: {min: 10000, max: 60000}
+    CAISO: {min: 10000, max: 55000}
     SRP: {min: 1000, max: 10000}
 
   # Demand divided by the operator forecast must fall in this band, for the operators
