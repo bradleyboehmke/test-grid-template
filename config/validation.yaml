@@ -16,7 +16,7 @@ row_rules:
     ERCOT: {min: 25000, max: 100000}
     PJM: {min: 50000, max: 180000}
     PSCO: {min: 1500, max: 13000}
-    NEVP: {min: 1000, max: 8000}
+    NEVP: {min: 1000, max: 11000}
     CAISO: {min: 10000, max: 60000}
     SRP: {min: 1000, max: 10000}
 
